@@ -1,0 +1,11 @@
+{
+  "name": "superteam-fundraising-guide",
+  "version": "1.0.0",
+  "description": "Fundraising guide and readiness checker for Web3 projects",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node tests/index.test.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
